@@ -1,4 +1,5 @@
 {
+  "odata.metadata": "https://datamall2.mytransport.sg/ltaodataservice/v3/BusArrival",
   "BusStopCode": "42986",
   "Services": [
     {
