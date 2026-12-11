@@ -1,0 +1,126 @@
+{
+  "odata.metadata": "https://datamall2.mytransport.sg/ltaodataservice/v3/BusArrival",
+  "BusStopCode": "42986",
+  "Services": [
+    {
+      "ServiceNo": "1",
+      "Operator": "SKPK",
+      "NextBus": {
+        "OriginCode": "42986",
+        "DestinationCode": "56788",
+        "EstimatedArrival": "2026-12-11T18:15:00+08:00",
+        "Monitored": 1,
+        "Latitude": "0.0",
+        "Longitude": "0.0",
+        "VisitNumber": "1",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": "SD"
+      },
+      "NextBus2": {
+        "OriginCode": "42986",
+        "DestinationCode": "56788",
+        "EstimatedArrival": "2026-12-11T18:30:00+08:00",
+        "Monitored": 1,
+        "Latitude": "0.0",
+        "Longitude": "0.0",
+        "VisitNumber": "1",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": "SD"
+      },
+      "NextBus3": {
+        "OriginCode": "42986",
+        "DestinationCode": "56788",
+        "EstimatedArrival": "2026-12-11T18:45:00+08:00",
+        "Monitored": 1,
+        "Latitude": "0.0",
+        "Longitude": "0.0",
+        "VisitNumber": "1",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": "SD"
+      }
+    },
+    {
+      "ServiceNo": "1000",
+      "Operator": "SKPK",
+      "NextBus": {
+        "OriginCode": "42986",
+        "DestinationCode": "42986",
+        "EstimatedArrival": "2026-12-11T18:15:00+08:00",
+        "Monitored": 1,
+        "Latitude": "0.0",
+        "Longitude": "0.0",
+        "VisitNumber": "1",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": "SD"
+      },
+      "NextBus2": {
+        "OriginCode": "42986",
+        "DestinationCode": "42986",
+        "EstimatedArrival": "2026-12-11T18:30:00+08:00",
+        "Monitored": 1,
+        "Latitude": "0.0",
+        "Longitude": "0.0",
+        "VisitNumber": "1",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": "SD"
+      },
+      "NextBus3": {
+        "OriginCode": "42986",
+        "DestinationCode": "42986",
+        "EstimatedArrival": "2026-12-11T18:45:00+08:00",
+        "Monitored": 1,
+        "Latitude": "0.0",
+        "Longitude": "0.0",
+        "VisitNumber": "1",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": "SD"
+      }
+    },
+    {
+      "ServiceNo": "1007",
+      "Operator": "SKPK",
+      "NextBus": {
+        "OriginCode": "42986",
+        "DestinationCode": "10965",
+        "EstimatedArrival": "2026-12-11T18:15:00+08:00",
+        "Monitored": 1,
+        "Latitude": "0.0",
+        "Longitude": "0.0",
+        "VisitNumber": "1",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": "SD"
+      },
+      "NextBus2": {
+        "OriginCode": "42986",
+        "DestinationCode": "10965",
+        "EstimatedArrival": "2026-12-11T18:30:00+08:00",
+        "Monitored": 1,
+        "Latitude": "0.0",
+        "Longitude": "0.0",
+        "VisitNumber": "1",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": "SD"
+      },
+      "NextBus3": {
+        "OriginCode": "42986",
+        "DestinationCode": "10965",
+        "EstimatedArrival": "2026-12-11T18:45:00+08:00",
+        "Monitored": 1,
+        "Latitude": "0.0",
+        "Longitude": "0.0",
+        "VisitNumber": "1",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": "SD"
+      }
+    }
+  }
+}
