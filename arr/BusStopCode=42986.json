@@ -7,38 +7,38 @@
       "NextBus": {
         "OriginCode": "42986",
         "DestinationCode": "56788",
-        "EstimatedArrival": "2026-12-12T18:30:00+08:00",
+        "EstimatedArrival": "",
         "Monitored": 1,
-        "Latitude": "0.0",
-        "Longitude": "0.0",
-        "VisitNumber": "1",
+        "Latitude": "",
+        "Longitude": "",
+        "VisitNumber": "",
         "Load": "SEA",
         "Feature": "WAB",
-        "Type": "SD"
+        "Type": ""
       },
       "NextBus2": {
         "OriginCode": "42986",
         "DestinationCode": "56788",
-        "EstimatedArrival": "2026-12-12T18:45:00+08:00",
+        "EstimatedArrival": "",
         "Monitored": 1,
         "Latitude": "0.0",
         "Longitude": "0.0",
         "VisitNumber": "1",
         "Load": "SEA",
         "Feature": "WAB",
-        "Type": "SD"
+        "Type": ""
       },
       "NextBus3": {
         "OriginCode": "42986",
         "DestinationCode": "56788",
-        "EstimatedArrival": "2026-12-12T19:00:00+08:00",
+        "EstimatedArrival": "",
         "Monitored": 1,
-        "Latitude": "0.0",
-        "Longitude": "0.0",
-        "VisitNumber": "1",
+        "Latitude": "",
+        "Longitude": "",
+        "VisitNumber": "",
         "Load": "SEA",
         "Feature": "WAB",
-        "Type": "SD"
+        "Type": ""
       }
     },
     {
@@ -47,38 +47,38 @@
       "NextBus": {
         "OriginCode": "42986",
         "DestinationCode": "42986",
-        "EstimatedArrival": "2026-12-12T18:30:00+08:00",
+        "EstimatedArrival": "",
         "Monitored": 1,
-        "Latitude": "0.0",
-        "Longitude": "0.0",
-        "VisitNumber": "1",
+        "Latitude": "",
+        "Longitude": "",
+        "VisitNumber": "",
         "Load": "SEA",
         "Feature": "WAB",
-        "Type": "SD"
+        "Type": ""
       },
       "NextBus2": {
         "OriginCode": "42986",
         "DestinationCode": "42986",
-        "EstimatedArrival": "2026-12-12T18:45:00+08:00",
+        "EstimatedArrival": "",
         "Monitored": 1,
-        "Latitude": "0.0",
-        "Longitude": "0.0",
-        "VisitNumber": "1",
+        "Latitude": "",
+        "Longitude": "",
+        "VisitNumber": "",
         "Load": "SEA",
         "Feature": "WAB",
-        "Type": "SD"
+        "Type": ""
       },
       "NextBus3": {
         "OriginCode": "42986",
         "DestinationCode": "42986",
-        "EstimatedArrival": "2026-12-12T19:00:00+08:00",
+        "EstimatedArrival": "",
         "Monitored": 1,
-        "Latitude": "0.0",
-        "Longitude": "0.0",
-        "VisitNumber": "1",
+        "Latitude": "",
+        "Longitude": "",
+        "VisitNumber": "",
         "Load": "SEA",
         "Feature": "WAB",
-        "Type": "SD"
+        "Type": ""
       }
     },
     {
@@ -87,38 +87,38 @@
       "NextBus": {
         "OriginCode": "42986",
         "DestinationCode": "10965",
-        "EstimatedArrival": "2026-12-12T18:30:00+08:00",
+        "EstimatedArrival": "",
         "Monitored": 1,
-        "Latitude": "0.0",
-        "Longitude": "0.0",
-        "VisitNumber": "1",
+        "Latitude": "",
+        "Longitude": "",
+        "VisitNumber": "",
         "Load": "SEA",
         "Feature": "WAB",
-        "Type": "SD"
+        "Type": ""
       },
       "NextBus2": {
         "OriginCode": "42986",
         "DestinationCode": "10965",
-        "EstimatedArrival": "2026-12-12T18:45:00+08:00",
+        "EstimatedArrival": "",
         "Monitored": 1,
         "Latitude": "0.0",
         "Longitude": "0.0",
         "VisitNumber": "1",
         "Load": "SEA",
         "Feature": "WAB",
-        "Type": "SD"
+        "Type": ""
       },
       "NextBus3": {
         "OriginCode": "42986",
         "DestinationCode": "10965",
-        "EstimatedArrival": "2026-12-12T19:00:00+08:00",
+        "EstimatedArrival": "",
         "Monitored": 1,
         "Latitude": "0.0",
         "Longitude": "0.0",
         "VisitNumber": "1",
         "Load": "SEA",
         "Feature": "WAB",
-        "Type": "SD"
+        "Type": ""
       }
     },
     {
@@ -127,38 +127,38 @@
       "NextBus": {
         "OriginCode": "42986",
         "DestinationCode": "40912",
-        "EstimatedArrival": "2026-12-12T18:30:00+08:00",
+        "EstimatedArrival": "",
         "Monitored": 1,
-        "Latitude": "0.0",
-        "Longitude": "0.0",
-        "VisitNumber": "1",
+        "Latitude": "",
+        "Longitude": "",
+        "VisitNumber": "",
         "Load": "SEA",
         "Feature": "WAB",
-        "Type": "SD"
+        "Type": ""
       },
       "NextBus2": {
         "OriginCode": "42986",
         "DestinationCode": "40912",
-        "EstimatedArrival": "2026-12-12T18:45:00+08:00",
+        "EstimatedArrival": "",
         "Monitored": 1,
-        "Latitude": "0.0",
-        "Longitude": "0.0",
-        "VisitNumber": "1",
+        "Latitude": "",
+        "Longitude": "",
+        "VisitNumber": "",
         "Load": "SEA",
         "Feature": "WAB",
-        "Type": "SD"
+        "Type": ""
       },
       "NextBus3": {
         "OriginCode": "42986",
         "DestinationCode": "40912",
-        "EstimatedArrival": "2026-12-12T19:00:00+08:00",
+        "EstimatedArrival": "",
         "Monitored": 1,
         "Latitude": "0.0",
         "Longitude": "0.0",
         "VisitNumber": "1",
         "Load": "SEA",
         "Feature": "WAB",
-        "Type": "SD"
+        "Type": ""
       }
     }
   ]
