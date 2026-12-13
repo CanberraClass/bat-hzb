@@ -23,7 +23,7 @@
         "Monitored": 1,
         "Latitude": "0.0",
         "Longitude": "0.0",
-        "VisitNumber": "1",
+        "VisitNumber": "7",
         "Load": "SEA",
         "Feature": "WAB",
         "Type": "DD"
@@ -33,9 +33,9 @@
         "DestinationCode": "42986",
         "EstimatedArrival": "2026-12-14T02:15:00+08:0",
         "Monitored": 1,
-        "Latitude": "",
-        "Longitude": "",
-        "VisitNumber": "",
+        "Latitude": "0.0",
+        "Longitude": "0.0",
+        "VisitNumber": "2",
         "Load": "SEA",
         "Feature": "WAB",
         "Type": "SD"
@@ -47,7 +47,7 @@
       "NextBus": {
         "OriginCode": "42986",
         "DestinationCode": "42986",
-        "EstimatedArrival": "2026-14-12T01:23:11+08:00",
+        "EstimatedArrival": "2026-14-12T02:01:11+08:00",
         "Monitored": 1,
         "Latitude": "0.0",
         "Longitude": "0.0",
@@ -59,7 +59,7 @@
       "NextBus2": {
         "OriginCode": "42986",
         "DestinationCode": "42986",
-        "EstimatedArrival": "2026-14-12T01:25:11+08:00",
+        "EstimatedArrival": "2026-14-12T02:25:11+08:00",
         "Monitored": 1,
         "Latitude": "0.0",
         "Longitude": "0.0",
@@ -71,7 +71,7 @@
       "NextBus3": {
         "OriginCode": "42986",
         "DestinationCode": "42986",
-        "EstimatedArrival": "2026-14-12T01:30:11+08:00",
+        "EstimatedArrival": "2026-14-12T02:30:11+08:00",
         "Monitored": 1,
         "Latitude": "0.0",
         "Longitude": "0.0",
