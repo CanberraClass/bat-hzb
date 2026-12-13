@@ -1,4 +1,85 @@
 {
   "BusStopCode": "40912",
-  "Services": []
+  "Services": [
+    {
+      "ServiceNo": "1000",
+      "Operator": "SKPK",
+      "NextBus": {
+        "OriginCode": "42986",
+        "DestinationCode": "42986",
+        "EstimatedArrival": "2026-12-14T02:22:19+08:00",
+        "Monitored": 1,
+        "Latitude": "3.1",
+        "Longitude": "3.122",
+        "VisitNumber": "1",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": "SD"
+      },
+      "NextBus2": {
+        "OriginCode": "42986",
+        "DestinationCode": "42986",
+        "EstimatedArrival": "2026-12-14T02:46:19+08:00",
+        "Monitored": 1,
+        "Latitude": "3.1",
+        "Longitude": "3.11",
+        "VisitNumber": "1",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": "DD"
+      },
+      "NextBus3": {
+        "OriginCode": "42986",
+        "DestinationCode": "42986",
+        "EstimatedArrival": "2026-12-14T03:01:19+08:00",
+        "Monitored": 1,
+        "Latitude": "3.13",
+        "Longitude": "14.11",
+        "VisitNumber": "1",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": "BD"
+      }
+    },
+    {
+      "ServiceNo": "1010",
+      "Operator": "SKPK",
+      "NextBus": {
+        "OriginCode": "40912",
+        "DestinationCode": "42986",
+        "EstimatedArrival": "2026-12-14T02:30:11+08:00",
+        "Monitored": 1,
+        "Latitude": "0.0",
+        "Longitude": "0.0",
+        "VisitNumber": "1",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": "SD"
+      },
+      "NextBus2": {
+        "OriginCode": "40912",
+        "DestinationCode": "42986",
+        "EstimatedArrival": "",
+        "Monitored": 1,
+        "Latitude": "",
+        "Longitude": "",
+        "VisitNumber": "",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": ""
+      },
+      "NextBus3": {
+        "OriginCode": "40912",
+        "DestinationCode": "42986",
+        "EstimatedArrival": "",
+        "Monitored": 1,
+        "Latitude": "0.0",
+        "Longitude": "0.0",
+        "VisitNumber": "1",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": ""
+      }
+    },
+  ]
 }
