@@ -1,4 +1,84 @@
 {
   "BusStopCode": "56788",
-  "Services": []
+  "Services": [
+    {
+      "ServiceNo": "1",
+      "Operator": "SKPK",
+      "NextBus": {
+        "OriginCode": "56788",
+        "DestinationCode": "42986",
+        "EstimatedArrival": "2026-12-14T01:20:31+08:00",
+        "Monitored": 1,
+        "Latitude": "0.0",
+        "Longitude": "0.0",
+        "VisitNumber": "5",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": "BD"
+      },
+      "NextBus2": {
+        "OriginCode": "56788",
+        "DestinationCode": "42986",
+        "EstimatedArrival": "",
+        "Monitored": 1,
+        "Latitude": "0.0",
+        "Longitude": "0.0",
+        "VisitNumber": "1",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": ""
+      },
+      "NextBus3": {
+        "OriginCode": "56788",
+        "DestinationCode": "42986",
+        "EstimatedArrival": "",
+        "Monitored": 1,
+        "Latitude": "",
+        "Longitude": "",
+        "VisitNumber": "",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": ""
+      }
+    },
+    {
+      "ServiceNo": "1000",
+      "Operator": "SKPK",
+      "NextBus": {
+        "OriginCode": "42986",
+        "DestinationCode": "42986",
+        "EstimatedArrival": "2026-14-12T01:23:11+08:00",
+        "Monitored": 1,
+        "Latitude": "",
+        "Longitude": "",
+        "VisitNumber": "",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": ""
+      },
+      "NextBus2": {
+        "OriginCode": "42986",
+        "DestinationCode": "42986",
+        "EstimatedArrival": "",
+        "Monitored": 1,
+        "Latitude": "",
+        "Longitude": "",
+        "VisitNumber": "",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": ""
+      },
+      "NextBus3": {
+        "OriginCode": "42986",
+        "DestinationCode": "42986",
+        "EstimatedArrival": "",
+        "Monitored": 1,
+        "Latitude": "",
+        "Longitude": "",
+        "VisitNumber": "",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": ""
+      }
+    }]
 }
