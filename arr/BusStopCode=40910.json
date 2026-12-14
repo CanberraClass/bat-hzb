@@ -7,7 +7,7 @@
       "NextBus": {
         "OriginCode": "40910",
         "DestinationCode": "43009",
-        "EstimatedArrival": "2026-12-14T18:15:00+08:00",
+        "EstimatedArrival": "2026-12-14T21:45:00+08:00",
         "Monitored": 1,
         "Latitude": "0.0",
         "Longitude": "0.0",
@@ -19,7 +19,7 @@
       "NextBus2": {
         "OriginCode": "42986",
         "DestinationCode": "43009",
-        "EstimatedArrival": "2026-12-14T18:30:00+08:00",
+        "EstimatedArrival": "2026-12-14T22:00:00+08:00",
         "Monitored": 1,
         "Latitude": "0.0",
         "Longitude": "0.0",
@@ -31,14 +31,14 @@
       "NextBus3": {
         "OriginCode": "42986",
         "DestinationCode": "43009",
-        "EstimatedArrival": "2026-12-14T18:45:00+08:00",
+        "EstimatedArrival": "",
         "Monitored": 1,
-        "Latitude": "0.0",
-        "Longitude": "0.0",
-        "VisitNumber": "1",
+        "Latitude": "",
+        "Longitude": "",
+        "VisitNumber": "",
         "Load": "SEA",
         "Feature": "WAB",
-        "Type": "SD"
+        "Type": ""
       }
     },
   ]
