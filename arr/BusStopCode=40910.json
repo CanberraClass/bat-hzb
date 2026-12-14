@@ -7,14 +7,14 @@
       "NextBus": {
         "OriginCode": "40910",
         "DestinationCode": "43009",
-        "EstimatedArrival": "2026-12-15T00:00:00+08:00",
+        "EstimatedArrival": "",
         "Monitored": 1,
         "Latitude": "0.0",
         "Longitude": "0.0",
         "VisitNumber": "1",
         "Load": "SEA",
         "Feature": "WAB",
-        "Type": "SD"
+        "Type": ""
       },
       "NextBus2": {
         "OriginCode": "40910",
