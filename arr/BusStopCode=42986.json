@@ -1,4 +1,45 @@
 {
   "BusStopCode": "42986",
-  "Services": []
+  "Services": [
+    {
+      "ServiceNo": "1007",
+      "Operator": "SKPK",
+      "NextBus": {
+        "OriginCode": "42986",
+        "DestinationCode": "10965",
+        "EstimatedArrival": "2026-12-14T17:00:22+08:00",
+        "Monitored": 1,
+        "Latitude": "0.0",
+        "Longitude": "0.0",
+        "VisitNumber": "1",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": "SD"
+      },
+      "NextBus2": {
+        "OriginCode": "42986",
+        "DestinationCode": "10965",
+        "EstimatedArrival": "2026-12-14T17:30:00+08:00",
+        "Monitored": 1,
+        "Latitude": "0.0",
+        "Longitude": "0.0",
+        "VisitNumber": "1",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": "SD"
+      },
+      "NextBus3": {
+        "OriginCode": "42986",
+        "DestinationCode": "10965",
+        "EstimatedArrival": "2026-12-14T18:00:00+08:00",
+        "Monitored": 1,
+        "Latitude": "0.0",
+        "Longitude": "0.0",
+        "VisitNumber": "1",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": "SD"
+      }
+    },
+  ]
 }
