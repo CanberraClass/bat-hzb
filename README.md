@@ -1,2 +1,3 @@
 # bat-hzb
-Housing Zeneth board
+Datas for HZB a collaboration of
+SK@BBT, CW 16
