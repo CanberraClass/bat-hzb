@@ -40,6 +40,46 @@
         "Feature": "WAB",
         "Type": ""
       }
+    },
+    {
+      "ServiceNo": "1015",
+      "Operator": "SKPK",
+      "NextBus": {
+        "OriginCode": "40910",
+        "DestinationCode": "20010",
+        "EstimatedArrival": "2026-12-14T23:15:00+08:00",
+        "Monitored": 1,
+        "Latitude": "0.0",
+        "Longitude": "0.0",
+        "VisitNumber": "1",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": "SD"
+      },
+      "NextBus2": {
+        "OriginCode": "40910",
+        "DestinationCode": "20010",
+        "EstimatedArrival": "2026-12-15T23:45:00+08:00",
+        "Monitored": 1,
+        "Latitude": "0.0",
+        "Longitude": "0.0",
+        "VisitNumber": "1",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": "SD"
+      },
+      "NextBus3": {
+        "OriginCode": "40910",
+        "DestinationCode": "20010",
+        "EstimatedArrival": "2026-12-15T00:15:00+08:00",
+        "Monitored": 1,
+        "Latitude": "0.0",
+        "Longitude": "0.0",
+        "VisitNumber": "1",
+        "Load": "SEA",
+        "Feature": "WAB",
+        "Type": ""
+      }
     }
   ]
 }
